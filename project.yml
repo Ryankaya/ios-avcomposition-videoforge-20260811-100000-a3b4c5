@@ -1,0 +1,32 @@
+name: VideoForge
+options:
+  bundleIdPrefix: com.ryankaya
+  deploymentTarget:
+    iOS: "16.2"
+  xcodeVersion: "15.0"
+targets:
+  VideoForge:
+    type: application
+    platform: iOS
+    sources:
+      - VideoForge
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.videoforge
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    info:
+      path: VideoForge/Info.plist
+      properties:
+        NSPhotoLibraryUsageDescription: "VideoForge needs access to Photos to import video clips for composition."
+        NSPhotoLibraryAddUsageDescription: "VideoForge saves exported compositions to your photo library."
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    entitlements:
+      path: VideoForge/VideoForge.entitlements

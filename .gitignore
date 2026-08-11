@@ -1,0 +1,14 @@
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcscmblueprint
+
+# Build artifacts
+build/
+*.o
+*.d
+
+# macOS
+.DS_Store
